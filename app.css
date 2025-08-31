@@ -1,0 +1,161 @@
+/* TermiNews Application Styles */
+
+/* Main container */
+#main-container {
+  height: 100%;
+  padding: 1;
+}
+
+/* Content area */
+#content-area {
+  height: 1fr;
+  padding: 1;
+}
+
+/* Status bar */
+#status-bar {
+  height: 3;
+  border-bottom: solid green;
+  padding: 0 1;
+  background: $accent;
+  color: $text;
+}
+
+.status-text {
+  text-align: center;
+  width: 100%;
+}
+
+/* Story list */
+#story-list {
+  height: 1fr;
+  padding: 1;
+}
+
+.story-list {
+  height: 1fr;
+}
+
+/* DataTable styles */
+#stories-table {
+  height: 1fr;
+  border: solid $primary;
+}
+
+#stories-table.hidden {
+  display: none;
+}
+
+/* Highlight selected row */
+#stories-table .datatable--cursor {
+  background: $accent;
+  color: $text;
+}
+
+/* Story cards */
+.story-card {
+  border: solid $primary;
+  margin: 1 0;
+  padding: 1;
+  background: $surface;
+  height: auto;
+  min-height: 8;
+}
+
+.story-card:hover {
+  background: $accent;
+  border: solid $accent-lighten-2;
+}
+
+.story-title {
+  color: $text;
+  margin-bottom: 1;
+  text-align: left;
+}
+
+.story-meta {
+  height: auto;
+  margin: 1 0;
+}
+
+.story-score {
+  color: $success;
+  margin-right: 2;
+}
+
+.story-author {
+  color: $accent;
+  margin-right: 2;
+}
+
+.story-comments {
+  color: $warning;
+}
+
+.story-url {
+  color: $text-muted;
+  margin: 1 0;
+  text-align: left;
+}
+
+.story-actions {
+  height: auto;
+  margin-top: 1;
+}
+
+.open-story-btn {
+  margin-right: 1;
+}
+
+/* Help overlay */
+#help-overlay {
+  background: $surface;
+  border: solid $primary;
+  padding: 2;
+}
+
+#help-overlay.hidden {
+  display: none;
+}
+
+.help-title {
+  text-align: center;
+  color: $primary;
+  margin-bottom: 2;
+}
+
+.help-content {
+  color: $text;
+}
+
+/* Loading state */
+.loading {
+  text-align: center;
+  color: $text-muted;
+}
+
+/* Focus states for navigation */
+.story-card:focus {
+  border: solid $accent-lighten-1;
+  background: $accent-lighten-3;
+}
+
+/* Button styles */
+Button {
+  margin: 1;
+}
+
+Button:focus {
+  background: $accent-lighten-1;
+}
+
+/* Header and footer customization */
+Header {
+  background: $primary;
+  color: $text;
+}
+
+Footer {
+  background: $primary;
+  color: $text;
+}
